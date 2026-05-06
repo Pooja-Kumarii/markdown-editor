@@ -1,0 +1,24 @@
+{
+  "name": "markdown-editor",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://Pooja-Kumarii.github.io/markdown-editor",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "marked": "^9.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.5",
+    "gh-pages": "^5.0.0"
+  }
+}
